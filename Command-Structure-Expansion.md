@@ -10,7 +10,10 @@ Channelized operation is a future enhancement as well, which simplifies many com
 The channelized data structure could look like:
 ```
 { "channels": [
-  {"1": "Channel Name One"} , {"2":"Channel Name Two"}, {"3":"Channel Name Three"} ]
+    {"1": "Channel Name One"},
+    {"2":"Channel Name Two"},
+    {"3":"Channel Name Three"}
+  ]
 }
 ```
 Adding the channels data structure allows use of the channel list in a UI.  The key allows for natural order sorting at the user's discretion.
