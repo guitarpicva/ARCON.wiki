@@ -1,5 +1,4 @@
-## For the first release of ARCON
-The primary control functions available via the TCP control socket are:
+For the first release of ARCON the primary control functions available via the TCP control socket are:
 
 1) `ptton` -- PTT ON
 2) `pttoff` -- PTT OFF
