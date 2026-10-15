@@ -4,6 +4,8 @@ By using [RSON](https://github.com/guitarpicva/RSON) files for each radio, the r
 
 The TCP Server connectivity is not covered by TLS by default, so it is recommended to keep the radio on the local LAN or to use a managed tunnel such as ZeroTier.  The first iteration of ARCON will expect the radio and ARCON program to run on the same PC, so that the serially connected radios may readily be connected together.  TCP connectivity is enabled for radios which support it, such as CODAN, or for where [Serial to TCP Bridge](https://github.com/guitarpicva/NetPortDart) software is in play.  This allows the user to have more flexible working arrangements with regard to radio hardware placement, and opens the door to remote operations.  Securing this TCP connection is left to the user.
 
+TCP was chosen for the ARCON client connection so that radios may be reached across any distance via secure IPv4 connectivity.  This opens the door for remotely controlled systems and/or shared systems to be managed from anywhere the internet is available.
+
 Companion Projects: 
 
 [RadioFiles](https://github.com/guitarpicva/RadioFiles)
