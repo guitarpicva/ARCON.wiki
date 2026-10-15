@@ -3,7 +3,7 @@
 ### DStar and VHF/UHF Operation
 The DStar radios which have a Fast Data function will be adding multiple commands to the future ARCON functionality.  That particular data set will be encapsulated in a `"dstar":{}` JSON object.  DStar or other VHF/UHF activities will require multiple parameters, such as split, tone, tsql, digital squelch, and in the case of DStar, own and other and relay call signs in use.  DStar will be the primary focus since for data, DStar is the most readily usable system (Fast Data) available today.
 
-### User Commands
+### User Commands (currently underway).
 User created commands which can direct the radio device shall be added via a "user_commands":{} object.  In this way future radios may be accommodated as well as allowing the programs which use ARCON to be modeled and implemented quickly. A special `user` command prefix may be employed in order to find the `user_commands` area in the RSON file.  This avoids traversing the entire JSON file to find the command label, as well as allowing the ability to re-use the same label in edge cases.
 
 ### Channelized Operation
