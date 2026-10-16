@@ -6,7 +6,7 @@ The DStar radios which have a Fast Data function will be adding multiple command
 ### User Commands (currently underway 2026-10).
 User created commands which can direct the radio device shall be added via a "user_commands" object.  The key name is at the user's discretion, but coordination with software providers would be prudent in order to normalize commonly seen user commands.  As the need and use of some commands becomes pervasive they would be added to the "official" community maintained RSON files as "standard" commands.
 
-An example for the Yaesu FT-450D which can turn the SPOT function on and off and create 3 AF Gain presets:
+An example for the Yaesu FT-450D which can turn the SPOT function on and off and create 4 AF Gain presets:
 ```
 "userCommands": [
   {"spoton":"CS1"},
