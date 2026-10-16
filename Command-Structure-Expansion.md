@@ -6,13 +6,15 @@ The DStar radios which have a Fast Data function will be adding multiple command
 ### User Commands (currently underway 2026-10).
 User created commands which can direct the radio device shall be added via a "user_commands" object.  The key name is at the user's discretion, but coordination with software providers would be prudent in order to normalize commonly seen user commands.  As the need and use of some commands becomes pervasive they would be added to the "official" community maintained RSON files as "standard" commands.
 
+An example for the Yaesu FT-450D which can turn the SPOT function on and off and create 3 AF Gain presets:
 ```
-"user_commands":[
-  "ucmd1": "x,y,z,a,b,c",
-  "ucmd7": "x,y,z,a,b,c",
-  .
-  .
-  .
+"userCommands": [
+  {"spoton":"CS1"},
+  {"spotoff":"CS0"},
+  {"voll": "AG0010"},
+  {"volm": "AG0020"},
+  {"volh": "AG0030"},
+  {"mute": "AG0000"}
 ]
 ```
 User commands may not re-use existing ARCON key names. If no "user_commands" are created the key should still be in the RSON file with an empty array as it's value `"user_commands": []`
